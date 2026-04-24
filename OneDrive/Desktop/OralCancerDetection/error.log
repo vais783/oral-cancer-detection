@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "C:\Users\vaish\OneDrive\Desktop\OralCancerDetection\test_load.py", line 31, in <module>
+    model = load_model("results/oral_cancer_cnn_model.h5")
+  File "C:\Users\vaish\AppData\Local\Programs\Python\Python310\lib\site-packages\keras\src\saving\saving_api.py", line 238, in load_model
+    return legacy_sm_saving_lib.load_model(
+  File "C:\Users\vaish\AppData\Local\Programs\Python\Python310\lib\site-packages\keras\src\utils\traceback_utils.py", line 70, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\vaish\AppData\Local\Programs\Python\Python310\lib\site-packages\keras\src\engine\base_layer.py", line 870, in from_config
+    raise TypeError(
+TypeError: Error when deserializing class 'InputLayer' using config={'batch_shape': [None, 128, 128, 3], 'dtype': 'float32', 'sparse': False, 'ragged': False, 'name': 'input_layer'}.
+
+Exception encountered: Unrecognized keyword arguments: ['batch_shape']
